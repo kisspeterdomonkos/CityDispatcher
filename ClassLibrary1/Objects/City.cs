@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using CityDispatcher.Objects.Enums;
+using CityDispatcher.Core.Objects.Enums;
 using System.Collections.ObjectModel;
 
-namespace CityDispatcher.Objects;
+namespace CityDispatcher.Core.Objects;
 
 public sealed class City
 {

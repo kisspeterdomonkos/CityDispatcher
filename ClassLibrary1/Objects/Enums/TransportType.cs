@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace CityDispatcher.Objects.Enums;
+namespace CityDispatcher.Core.Objects.Enums;
 
 public enum TransportType
 {

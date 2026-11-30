@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="CityDispatcher/CityDispatcher.csproj" />
+  <Project Path="CityDispatcher/CityDispatcher.Client.csproj" />
+  <Project Path="ClassLibrary1/CityDispatcher.Core.csproj" Id="283ef9a3-ddd3-43bb-aa89-a065cdb1c92d" />
 </Solution>

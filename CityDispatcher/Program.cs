@@ -1,7 +1,7 @@
-﻿using CityDispatcher.Objects;
-using CityDispatcher.Objects.Enums;
+﻿using CityDispatcher.Core.Objects;
+using CityDispatcher.Core.Objects.Enums;
 
-namespace CityDispatcher;
+namespace CityDispatcher.Client;
 
 internal class Program
 {
