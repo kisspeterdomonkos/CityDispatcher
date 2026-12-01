@@ -1,6 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using CityDispatcher.Core.Objects.Enums;
+﻿using CityDispatcher.Core.Objects.Enums;
 using System.Collections.ObjectModel;
 
 namespace CityDispatcher.Core.Objects;

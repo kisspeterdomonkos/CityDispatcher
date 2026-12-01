@@ -28,5 +28,16 @@ internal class Program
             Distance: {connection.Distance}
             """
          );
+
+        TransportNetwork network = new TransportNetwork(budapest);
+
+        Console.WriteLine($"""
+
+            Transport network:
+            Capital: {network.Capital.Name}
+            Number of cities: {network.Cities.Count}
+            Number of connections: {network.Connections.Count}
+            """
+         );
     }
 }
