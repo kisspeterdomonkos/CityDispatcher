@@ -9,7 +9,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\CityDispatcher.Core\CityDispatcher.Core.csproj" />
-    <ProjectReference Include="..\ClassLibrary1\CityDispatcher.Core.csproj" />
   </ItemGroup>
 
 </Project>
